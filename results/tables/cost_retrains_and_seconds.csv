@@ -1,0 +1,12 @@
+name,h,n_fits,fit_seconds,kind
+GBM normalized (static),24,1,,
+GBM normalized tuned (static),24,1,54.5,
+"GBM normalized, drift-triggered retrain",24,5,47.5,
+"GBM normalized, retrain every 3 months, last 6 months",24,22,162.5,
+"GBM normalized, retrain every 6 months, last 12 months",24,11,150.5,
+GBM raw (static),24,1,,
+blend: 50% Chronos + 50% tuned GBM,24,1,,point
+chronos-bolt-small (zero-shot),24,0,4939.9,q50
+chronos-bolt-small (zero-shot) q10,24,0,4939.9,quantile
+chronos-bolt-small (zero-shot) q90,24,0,4939.9,quantile
+seasonal naive (same hour last week),24,1,,

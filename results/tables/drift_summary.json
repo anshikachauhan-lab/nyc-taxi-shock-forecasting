@@ -1,0 +1,9 @@
+{
+ "onset": "2020-03-13",
+ "collapse": "2020-03-16",
+ "n_alarms": "4",
+ "false_before_shock": "1",
+ "first_at_shock": "2020-03-16",
+ "days_after_onset": "3",
+ "all_dates": "2020-01-07, 2020-03-16, 2023-09-30, 2024-01-01"
+}

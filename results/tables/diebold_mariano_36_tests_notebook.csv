@@ -1,0 +1,37 @@
+model,vs,period,mean diff,p,verdict
+GBM normalized (static),seasonal naive,pre-shock,-0.0649,0.0,better
+GBM normalized (static),seasonal naive,shock,-0.0889,0.0045,better
+GBM normalized (static),seasonal naive,recovery,-0.0535,0.0,better
+GBM normalized (static),seasonal naive,new normal,-0.0875,0.0012,better
+GBM normalized tuned (static),GBM normalized (static),pre-shock,-0.0127,0.0,better
+GBM normalized tuned (static),GBM normalized (static),shock,-0.0043,0.5682,no real difference
+GBM normalized tuned (static),GBM normalized (static),recovery,-0.0047,0.0,better
+GBM normalized tuned (static),GBM normalized (static),new normal,-0.0144,0.017,better
+"GBM normalized, retrain every 6 months, last 1...",GBM normalized (static),pre-shock,-0.0015,0.0039,better
+"GBM normalized, retrain every 6 months, last 1...",GBM normalized (static),shock,-0.0165,0.0527,no real difference
+"GBM normalized, retrain every 6 months, last 1...",GBM normalized (static),recovery,0.003,0.0893,no real difference
+"GBM normalized, retrain every 6 months, last 1...",GBM normalized (static),new normal,-0.0175,0.1325,no real difference
+"GBM normalized, retrain every 3 months, last 6...",GBM normalized (static),pre-shock,0.0131,0.0004,worse
+"GBM normalized, retrain every 3 months, last 6...",GBM normalized (static),shock,-0.0287,0.1707,no real difference
+"GBM normalized, retrain every 3 months, last 6...",GBM normalized (static),recovery,0.006,0.0289,worse
+"GBM normalized, retrain every 3 months, last 6...",GBM normalized (static),new normal,0.0083,0.0009,worse
+"GBM normalized, drift-triggered retrain",GBM normalized (static),pre-shock,0.0004,0.1604,no real difference
+"GBM normalized, drift-triggered retrain",GBM normalized (static),shock,-0.0133,0.1505,no real difference
+"GBM normalized, drift-triggered retrain",GBM normalized (static),recovery,0.0038,0.3008,no real difference
+"GBM normalized, drift-triggered retrain",GBM normalized (static),new normal,-0.0218,0.4156,no real difference
+Chronos-Bolt small (zero-shot),GBM normalized tuned (static),pre-shock,0.03,0.0007,worse
+Chronos-Bolt small (zero-shot),GBM normalized tuned (static),shock,-0.0783,0.0488,better
+Chronos-Bolt small (zero-shot),GBM normalized tuned (static),recovery,0.0101,0.0033,worse
+Chronos-Bolt small (zero-shot),GBM normalized tuned (static),new normal,0.0217,0.0143,worse
+Chronos-Bolt small (zero-shot),"GBM normalized, retrain every 3 months, last 6...",pre-shock,0.0042,0.469,no real difference
+Chronos-Bolt small (zero-shot),"GBM normalized, retrain every 3 months, last 6...",shock,-0.0539,0.0442,better
+Chronos-Bolt small (zero-shot),"GBM normalized, retrain every 3 months, last 6...",recovery,-0.0006,0.8084,no real difference
+Chronos-Bolt small (zero-shot),"GBM normalized, retrain every 3 months, last 6...",new normal,-0.0011,0.7965,no real difference
+Blend 50% Chronos + 50% tuned GBM,GBM normalized tuned (static),pre-shock,0.0056,0.1598,no real difference
+Blend 50% Chronos + 50% tuned GBM,GBM normalized tuned (static),shock,-0.0548,0.0075,better
+Blend 50% Chronos + 50% tuned GBM,GBM normalized tuned (static),recovery,-0.0055,0.0015,better
+Blend 50% Chronos + 50% tuned GBM,GBM normalized tuned (static),new normal,0.0007,0.8744,no real difference
+Blend 50% Chronos + 50% tuned GBM,Chronos-Bolt small (zero-shot),pre-shock,-0.0244,0.0,better
+Blend 50% Chronos + 50% tuned GBM,Chronos-Bolt small (zero-shot),shock,0.0234,0.225,no real difference
+Blend 50% Chronos + 50% tuned GBM,Chronos-Bolt small (zero-shot),recovery,-0.0155,0.0,better
+Blend 50% Chronos + 50% tuned GBM,Chronos-Bolt small (zero-shot),new normal,-0.021,0.0,better

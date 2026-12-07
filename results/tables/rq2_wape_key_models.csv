@@ -1,0 +1,5 @@
+,Seasonal naive,GBM (team),GBM tuned,GBM retrained every 6 mo,Chronos-Bolt zero-shot,Blend 50/50 (Chronos + GBM tuned)
+Pre-shock,0.2028,0.1463,0.1347,0.145,0.1576,0.1373
+Shock,0.3605,0.289,0.2849,0.2764,0.2416,0.2508
+Recovery,0.2127,0.1678,0.1626,0.1694,0.1702,0.1569
+New normal,0.238,0.1829,0.1753,0.1766,0.1864,0.1714

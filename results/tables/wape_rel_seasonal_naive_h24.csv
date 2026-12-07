@@ -1,0 +1,10 @@
+,pre-shock (Jul 2019 - Feb 2020),shock (Mar - Dec 2020),recovery (2021 - 2022),new normal (2023 - 2024)
+seasonal naive (same hour last week),1.0,1.0,1.0,1.0
+GBM raw (static),0.718,0.919,0.813,0.79
+GBM normalized (static),0.721,0.802,0.789,0.768
+"GBM normalized, drift-triggered retrain",0.723,0.786,0.828,0.788
+"GBM normalized, retrain every 6 months, last 12 months",0.715,0.767,0.796,0.742
+"GBM normalized, retrain every 3 months, last 6 months",0.774,0.75,0.806,0.792
+GBM normalized tuned (static),0.664,0.79,0.765,0.737
+chronos-bolt-small (zero-shot),0.777,0.67,0.8,0.783
+blend: 50% Chronos + 50% tuned GBM,0.677,0.696,0.738,0.72

@@ -1,0 +1,10 @@
+model,Pre-shock,Shock,Recovery,New normal
+Seasonal naive,0.0005,0.1137,-0.0044,0.0002
+LightGBM raw,0.0058,0.1495,0.0184,0.0186
+LightGBM normalised,-0.0057,0.0703,-0.0102,-0.0126
+LightGBM tuned,-0.0008,0.078,-0.0041,-0.0061
+Retrain 6m/12m,-0.0048,0.072,0.0073,-0.0053
+Retrain 3m/6m,0.0026,0.0919,0.0104,0.0062
+Drift-triggered,-0.0037,0.0461,-0.044,-0.0208
+Chronos,-0.0188,0.0094,-0.0324,-0.0288
+Blend 50/50,-0.0098,0.0437,-0.0182,-0.0175

@@ -1,0 +1,21 @@
+vs,period,mean_daily_wape_diff,t,p
+GBM normalized tuned (static),pre-shock (Jul 2019 - Feb 2020),0.03,3.38,0.0007
+GBM normalized tuned (static),shock (Mar - Dec 2020),-0.0783,-1.97,0.0488
+GBM normalized tuned (static),recovery (2021 - 2022),0.0101,2.94,0.0033
+GBM normalized tuned (static),new normal (2023 - 2024),0.0217,2.45,0.0143
+"GBM normalized, retrain every 3 months, last 6 months",pre-shock (Jul 2019 - Feb 2020),0.0042,0.72,0.469
+"GBM normalized, retrain every 3 months, last 6 months",shock (Mar - Dec 2020),-0.0539,-2.01,0.0442
+"GBM normalized, retrain every 3 months, last 6 months",recovery (2021 - 2022),-0.0006,-0.24,0.8084
+"GBM normalized, retrain every 3 months, last 6 months",new normal (2023 - 2024),-0.0011,-0.26,0.7965
+"GBM normalized, retrain every 6 months, last 12 months",pre-shock (Jul 2019 - Feb 2020),0.0188,2.36,0.0183
+"GBM normalized, retrain every 6 months, last 12 months",shock (Mar - Dec 2020),-0.0661,-1.7,0.0883
+"GBM normalized, retrain every 6 months, last 12 months",recovery (2021 - 2022),0.0024,0.77,0.4408
+"GBM normalized, retrain every 6 months, last 12 months",new normal (2023 - 2024),0.0248,1.85,0.0649
+GBM normalized (static),pre-shock (Jul 2019 - Feb 2020),0.0173,2.23,0.0255
+GBM normalized (static),shock (Mar - Dec 2020),-0.0826,-1.76,0.0781
+GBM normalized (static),recovery (2021 - 2022),0.0053,1.47,0.1409
+GBM normalized (static),new normal (2023 - 2024),0.0073,1.52,0.1276
+seasonal naive (same hour last week),pre-shock (Jul 2019 - Feb 2020),-0.0476,-5.32,0.0
+seasonal naive (same hour last week),shock (Mar - Dec 2020),-0.1715,-2.28,0.0226
+seasonal naive (same hour last week),recovery (2021 - 2022),-0.0481,-9.12,0.0
+seasonal naive (same hour last week),new normal (2023 - 2024),-0.0802,-3.17,0.0015

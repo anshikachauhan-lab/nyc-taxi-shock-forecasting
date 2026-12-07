@@ -1,0 +1,28 @@
+group,model,pre-shock (Jul 2019 - Feb 2020),shock (Mar - Dec 2020),recovery (2021 - 2022),new normal (2023 - 2024)
+airport,seasonal naive (same hour last week),0.217,0.465,0.2218,0.2305
+airport,GBM raw (static),0.1706,0.4695,0.2002,0.1967
+airport,GBM normalized (static),0.1703,0.3886,0.1802,0.1827
+airport,"GBM normalized, drift-triggered retrain",0.1705,0.3709,0.1937,0.1912
+airport,"GBM normalized, retrain every 6 months, last 12 months",0.1709,0.3751,0.1813,0.1805
+airport,"GBM normalized, retrain every 3 months, last 6 months",0.1756,0.3651,0.1845,0.1879
+airport,GBM normalized tuned (static),0.1616,0.3941,0.1741,0.1748
+airport,chronos-bolt-small (zero-shot),0.1728,0.3131,0.179,0.1828
+airport,blend: 50% Chronos + 50% tuned GBM,0.1615,0.3439,0.1709,0.1723
+manhattan,seasonal naive (same hour last week),0.1946,0.3413,0.202,0.2282
+manhattan,GBM raw (static),0.1378,0.3049,0.1599,0.1764
+manhattan,GBM normalized (static),0.139,0.2699,0.158,0.1737
+manhattan,"GBM normalized, drift-triggered retrain",0.1394,0.2663,0.1664,0.1787
+manhattan,"GBM normalized, retrain every 6 months, last 12 months",0.1375,0.2577,0.1603,0.1677
+manhattan,"GBM normalized, retrain every 3 months, last 6 months",0.1502,0.2531,0.1623,0.18
+manhattan,GBM normalized tuned (static),0.1271,0.2632,0.1522,0.1656
+manhattan,chronos-bolt-small (zero-shot),0.1513,0.2264,0.1619,0.1787
+manhattan,blend: 50% Chronos + 50% tuned GBM,0.1302,0.2328,0.1475,0.1626
+other_boroughs,seasonal naive (same hour last week),0.5538,0.8917,0.7526,0.745
+other_boroughs,GBM raw (static),0.4506,1.0719,0.7679,0.714
+other_boroughs,GBM normalized (static),0.424,0.8206,0.6503,0.6284
+other_boroughs,"GBM normalized, drift-triggered retrain",0.424,0.7656,0.6327,0.6011
+other_boroughs,"GBM normalized, retrain every 6 months, last 12 months",0.4231,0.7959,0.6131,0.5867
+other_boroughs,"GBM normalized, retrain every 3 months, last 6 months",0.4297,0.7424,0.6126,0.5965
+other_boroughs,GBM normalized tuned (static),0.4143,0.8953,0.6779,0.6467
+other_boroughs,chronos-bolt-small (zero-shot),0.4169,0.6746,0.5818,0.5737
+other_boroughs,blend: 50% Chronos + 50% tuned GBM,0.4052,0.7543,0.607,0.5892

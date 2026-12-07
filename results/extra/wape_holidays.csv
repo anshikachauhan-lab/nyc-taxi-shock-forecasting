@@ -1,0 +1,33 @@
+model,period,holiday,wape,zone_hours
+Seasonal naive,New normal,False,0.231,1701200
+LightGBM tuned,New normal,False,0.1731,1701200
+Chronos,New normal,False,0.1806,1701200
+Blend 50/50,New normal,False,0.1679,1701200
+Seasonal naive,New normal,True,0.5555,52800
+LightGBM tuned,New normal,True,0.2765,52800
+Chronos,New normal,True,0.4492,52800
+Blend 50/50,New normal,True,0.3296,52800
+Seasonal naive,Pre-shock,False,0.1915,563900
+LightGBM tuned,Pre-shock,False,0.1322,563900
+Chronos,Pre-shock,False,0.1478,563900
+Blend 50/50,Pre-shock,False,0.1317,563900
+Seasonal naive,Pre-shock,True,0.6341,21600
+LightGBM tuned,Pre-shock,True,0.2297,21600
+Chronos,Pre-shock,True,0.5318,21600
+Blend 50/50,Pre-shock,True,0.3512,21600
+Seasonal naive,Recovery,False,0.2072,1698800
+LightGBM tuned,Recovery,False,0.1602,1698800
+Chronos,Recovery,False,0.1658,1698800
+Blend 50/50,Recovery,False,0.1543,1698800
+Seasonal naive,Recovery,True,0.4427,52800
+LightGBM tuned,Recovery,True,0.2619,52800
+Chronos,Recovery,True,0.3551,52800
+Blend 50/50,Recovery,True,0.2644,52800
+Seasonal naive,Shock,False,0.3545,717400
+LightGBM tuned,Shock,False,0.2824,717400
+Chronos,Shock,False,0.2351,717400
+Blend 50/50,Shock,False,0.2467,717400
+Seasonal naive,Shock,True,0.72,16800
+LightGBM tuned,Shock,True,0.4326,16800
+Chronos,Shock,True,0.6311,16800
+Blend 50/50,Shock,True,0.4973,16800

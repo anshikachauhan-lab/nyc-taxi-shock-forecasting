@@ -1,0 +1,85 @@
+{
+ "h24__seasonal_naive_same_hour_last_week": {
+  "name": "seasonal naive (same hour last week)",
+  "h": 24,
+  "n_fits": 1,
+  "fit_seconds": NaN,
+  "source": "team notebook (verified identical)"
+ },
+ "h24__gbm_raw_static": {
+  "name": "GBM raw (static)",
+  "h": 24,
+  "n_fits": 1,
+  "fit_seconds": NaN,
+  "source": "team notebook (verified identical)"
+ },
+ "h24__gbm_normalized_static": {
+  "name": "GBM normalized (static)",
+  "h": 24,
+  "n_fits": 1,
+  "fit_seconds": NaN,
+  "source": "team notebook (verified identical)"
+ },
+ "h24__gbm_normalized_drift_triggered_retrain": {
+  "name": "GBM normalized, drift-triggered retrain",
+  "h": 24,
+  "n_fits": 5,
+  "fit_seconds": 47.5,
+  "wall_seconds": 99.1,
+  "alarms": "2020-01-07, 2020-03-16, 2023-09-30, 2024-01-01"
+ },
+ "h24__gbm_normalized_retrain_every_6_months_last_12_months": {
+  "name": "GBM normalized, retrain every 6 months, last 12 months",
+  "h": 24,
+  "n_fits": 11,
+  "fit_seconds": 150.5,
+  "wall_seconds": 203.3
+ },
+ "h24__gbm_normalized_retrain_every_3_months_last_6_months": {
+  "name": "GBM normalized, retrain every 3 months, last 6 months",
+  "h": 24,
+  "n_fits": 22,
+  "fit_seconds": 162.5,
+  "wall_seconds": 216.7
+ },
+ "h24__gbm_normalized_tuned_static": {
+  "name": "GBM normalized tuned (static)",
+  "h": 24,
+  "n_fits": 1,
+  "fit_seconds": 54.5,
+  "wall_seconds": 666.9,
+  "params": "{\"num_leaves\": 255, \"min_child_samples\": 500, \"n_estimators\": 696}"
+ },
+ "h24__chronos_bolt_small_zero_shot_q10": {
+  "name": "chronos-bolt-small (zero-shot) q10",
+  "h": 24,
+  "n_fits": 0,
+  "fit_seconds": 4939.9,
+  "kind": "quantile",
+  "source": "Colab run 29 Nov, CPU"
+ },
+ "h24__chronos_bolt_small_zero_shot": {
+  "name": "chronos-bolt-small (zero-shot)",
+  "h": 24,
+  "n_fits": 0,
+  "fit_seconds": 4939.9,
+  "kind": "q50",
+  "source": "Colab run 29 Nov, CPU"
+ },
+ "h24__chronos_bolt_small_zero_shot_q90": {
+  "name": "chronos-bolt-small (zero-shot) q90",
+  "h": 24,
+  "n_fits": 0,
+  "fit_seconds": 4939.9,
+  "kind": "quantile",
+  "source": "Colab run 29 Nov, CPU"
+ },
+ "h24__blend_50_chronos_50_tuned_gbm": {
+  "name": "blend: 50% Chronos + 50% tuned GBM",
+  "h": 24,
+  "n_fits": 1,
+  "fit_seconds": NaN,
+  "kind": "point",
+  "source": "average of saved predictions"
+ }
+}

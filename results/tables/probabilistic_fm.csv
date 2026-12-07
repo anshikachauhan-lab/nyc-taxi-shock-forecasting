@@ -1,0 +1,5 @@
+model,period,scaled_pinball,coverage_80,rel_width_80
+chronos-bolt-small (zero-shot),pre-shock (Jul 2019 - Feb 2020),0.0523,0.82,0.514
+chronos-bolt-small (zero-shot),shock (Mar - Dec 2020),0.0785,0.797,0.696
+chronos-bolt-small (zero-shot),recovery (2021 - 2022),0.0551,0.815,0.54
+chronos-bolt-small (zero-shot),new normal (2023 - 2024),0.0613,0.816,0.59

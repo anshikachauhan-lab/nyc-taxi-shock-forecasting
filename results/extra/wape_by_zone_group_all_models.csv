@@ -1,0 +1,28 @@
+zone_group,model,Pre-shock,Shock,Recovery,New normal
+airport,Blend 50/50,0.1615,0.3439,0.1709,0.1723
+airport,Chronos,0.1728,0.3131,0.179,0.1828
+airport,Drift-triggered,0.1705,0.3709,0.1937,0.1912
+airport,LightGBM normalised,0.1703,0.3886,0.1802,0.1827
+airport,LightGBM raw,0.1706,0.4695,0.2002,0.1967
+airport,LightGBM tuned,0.1616,0.3941,0.1741,0.1748
+airport,Retrain 3m/6m,0.1756,0.3651,0.1845,0.1879
+airport,Retrain 6m/12m,0.1709,0.3751,0.1813,0.1805
+airport,Seasonal naive,0.217,0.465,0.2218,0.2305
+manhattan,Blend 50/50,0.1302,0.2328,0.1475,0.1626
+manhattan,Chronos,0.1513,0.2264,0.1619,0.1787
+manhattan,Drift-triggered,0.1394,0.2663,0.1664,0.1787
+manhattan,LightGBM normalised,0.139,0.2699,0.158,0.1737
+manhattan,LightGBM raw,0.1378,0.3049,0.1599,0.1764
+manhattan,LightGBM tuned,0.1271,0.2632,0.1522,0.1656
+manhattan,Retrain 3m/6m,0.1502,0.2531,0.1623,0.18
+manhattan,Retrain 6m/12m,0.1375,0.2577,0.1603,0.1677
+manhattan,Seasonal naive,0.1946,0.3413,0.202,0.2282
+other_boroughs,Blend 50/50,0.4052,0.7543,0.607,0.5892
+other_boroughs,Chronos,0.4169,0.6746,0.5818,0.5737
+other_boroughs,Drift-triggered,0.424,0.7656,0.6327,0.6011
+other_boroughs,LightGBM normalised,0.424,0.8206,0.6503,0.6284
+other_boroughs,LightGBM raw,0.4506,1.0719,0.7679,0.714
+other_boroughs,LightGBM tuned,0.4143,0.8953,0.6779,0.6467
+other_boroughs,Retrain 3m/6m,0.4297,0.7424,0.6126,0.5965
+other_boroughs,Retrain 6m/12m,0.4231,0.7959,0.6131,0.5867
+other_boroughs,Seasonal naive,0.5538,0.8917,0.7526,0.745
