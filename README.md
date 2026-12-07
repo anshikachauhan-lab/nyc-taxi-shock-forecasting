@@ -3,7 +3,7 @@
 **STA 382N Advanced Machine Learning · McCombs School of Business, UT Austin · Fall 2026**
 Anshika Chauhan · Andrew Chan · Joshuah Pribell · Tito Uchebenu
 
-📝 **Blog post:** [ADD MEDIUM LINK] · 🎞️ **Slides:** [`docs/Presentation_Slides.pdf`](docs/Presentation_Slides.pdf)
+📝 **Blog post:** XXXX · 🎞️ **Slides:** [`docs/Presentation_Slides.pdf`](docs/Presentation_Slides.pdf)
 
 In March 2020, New York yellow-taxi pickups fell about 95% in two weeks. We froze forecasting models in June 2019 and asked them to predict hourly pickups in the 100 busiest taxi zones, 24 hours ahead, every day through December 2024.
 
@@ -165,9 +165,8 @@ All settings live in `src/taxi/config.py`.
 - **Possible pretraining exposure.** Chronos's published pretraining collection appears to include NYC taxi counts from 2015 (not our test years).
 - **Many tests.** The Diebold-Mariano tests have no multiple-comparison correction.
 
-## Reuse and acknowledgements
+## Acknowledgements
 
-See [REUSED_CODE_AND_MODELS.md](REUSED_CODE_AND_MODELS.md). In short:
 - **Data:** NYC TLC.
 - **Pretrained model:** `amazon/chronos-bolt-small`, Apache-2.0, used unchanged.
 - **Libraries:** LightGBM, pandas, NumPy, SciPy, scikit-learn, matplotlib.
