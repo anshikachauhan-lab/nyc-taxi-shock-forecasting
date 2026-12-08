@@ -3,7 +3,7 @@
 **STA 382N Advanced Machine Learning · McCombs School of Business, UT Austin · Fall 2026**
 Anshika Chauhan · Andrew Chan · Joshuah Pribell · Tito Uchebenu
 
-📝 **Blog post:** XXXX · 🎞️ **Slides:** [`docs/Presentation_Slides.pdf`](docs/Presentation_Slides.pdf)
+📝 **Blog post:** [`The New York City Stopped, Our Forecasts Didn’t Notice.`](https://medium.com/@anshikachauhan02/the-new-york-city-stopped-our-forecasts-didnt-notice-eb398a8bd85b?postPublishedType=initial) · 🎞️ **Slides:** [`Slides`](https://docs.google.com/presentation/d/10WFnPX62tDjXCvUcUmAOpG9hRs8HeXS_OXiEi2xBCGw/edit?slide=id.h31b0383bb7884b99_1_0#slide=id.h31b0383bb7884b99_1_0)
 
 In March 2020, New York yellow-taxi pickups fell about 95% in two weeks. We froze forecasting models in June 2019 and asked them to predict hourly pickups in the 100 busiest taxi zones, 24 hours ahead, every day through December 2024.
 
